@@ -1,0 +1,8 @@
+Django>=4.2
+djangorestframework
+django-allauth
+dj-rest-auth
+python-dotenv
+requests
+PyJWT
+cryptography
